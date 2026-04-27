@@ -1,0 +1,10 @@
+# Data files
+data/raw/*.parquet
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
